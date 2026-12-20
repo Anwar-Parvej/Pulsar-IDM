@@ -9,7 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/raw/refs/heads/main/linux/pulsar-idm_1.0.0-alpha1_amd64.deb"><strong>Download for Linux (.deb · amd64)</strong></a> &nbsp; · &nbsp; <a href="linux/README.md">Alpha 1 — installation and test status</a>
+  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/raw/refs/heads/main/linux/pulsar-idm_1.0.0-alpha1_amd64.deb"><img src="https://img.shields.io/badge/%E2%86%93_Download_for_Linux_amd64-AC490E?style=for-the-badge&amp;logo=linux&amp;logoColor=white" height="36" alt="Download Pulsar IDM for Linux amd64 (.deb), Alpha 1"></a>
+  <br>
+  <a href="linux/README.md">Linux Alpha 1 · .deb · Installation and test status</a>
 </p>
 
 <p align="center">
