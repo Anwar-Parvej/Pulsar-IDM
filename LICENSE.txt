@@ -1,0 +1,13 @@
+﻿Pulsar IDM — v1.0.0
+
+DISCLAIMER
+
+Pulsar IDM is provided "as is", without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and non-infringement.
+
+In no event shall Rumi PK be liable for any claim, damages, data loss, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software. Users are solely responsible for ensuring that their downloads and use of this tool comply with applicable laws, copyright regulations, and third-party terms of service.
+
+LICENSE (Proprietary / Personal Use)
+
+© 2026 Rumi PK. All rights reserved.
+
+This software is licensed for personal, non-commercial use only. Unauthorized copying, redistribution, reverse engineering, modification, or commercial exploitation of Pulsar IDM, via any medium, is strictly prohibited without prior written permission from the developer.

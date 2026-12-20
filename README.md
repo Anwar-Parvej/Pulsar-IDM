@@ -1,2 +1,87 @@
-# Pulsar-IDM
-Pulsar IDM — A modern Windows download manager featuring seamless browser integration, smart download capture, video and audio downloads, queue management, and a sleek desktop experience. Developed by Rumi PK.
+<p align="center">
+  <img src="assets/banner.png" width="100%" alt="Pulsar IDM — Download manager for Windows x64. The progress window shows transfer speed, time remaining and pause controls.">
+</p>
+
+<p align="center">
+  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases"><img src="assets/releases.png" width="174" alt="View releases"></a>
+</p>
+
+<p align="center">
+  <a href="#installation">Installation</a> · <a href="#browser-setup">Browser setup</a> · <a href="#video-and-mp3">Video and MP3</a> · <a href="#support">Support</a>
+</p>
+
+**Pulsar IDM** sends downloads from your browser to a Windows desktop app. Choose a folder, start the transfer now or queue it for later. Each download has its own progress window, so you can keep browsing with the dashboard in the system tray.
+
+| When you want to… | Use |
+| --- | --- |
+| Save files to the right place | Choose a category and remember its folder. |
+| Return to a download later | Select **Download Later** and start it from the queue. |
+| Avoid overwriting a file | Keep a numbered copy or replace the existing file after the download. |
+| Find a finished download | Select **Open file** or **Open folder** in the completion window. |
+
+## Installation
+
+**Windows x64 · Desktop v1.0.0 · Browser extension v1.5.4**
+
+1. Open [Releases](https://github.com/Anwar-Parvej/Pulsar-IDM/releases). When v1.0.0 is available, expand **Assets** and download `Pulsar-Setup-v1.0.0-x64.exe`.
+2. Check the installer against the [SHA-256 checksums](SHA256SUMS.txt). The v1.0.0 installer is unsigned.
+3. Run the installer, review the license and launch **Pulsar Download Manager**.
+4. Connect your browser below. To download video or MP3 files, also install the [video tools](#video-and-mp3).
+
+<details>
+<summary>Verify the installer in PowerShell</summary>
+
+Open PowerShell in the folder containing the downloaded installer and run
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\Pulsar-Setup-v1.0.0-x64.exe'
+```
+
+Compare the full hash with the installer entry in [SHA256SUMS.txt](SHA256SUMS.txt). If the values differ, stop and download the installer again from Releases.
+
+</details>
+
+## Browser setup
+
+The developer tested download capture on **Windows 10** with all four browsers below. Windows 11 x64 testing is pending.
+
+| Browser | Open this address | Extension |
+| --- | --- | --- |
+| Google Chrome | `chrome://extensions/` | ChromeExtension |
+| Microsoft Edge | `edge://extensions/` | ChromeExtension |
+| Brave | `brave://extensions/` | ChromeExtension |
+| Mozilla Firefox 142+ | `about:addons` | Signed Firefox XPI |
+
+**Chrome, Edge and Brave** — Turn on **Developer mode**, click **Load unpacked** and select the installed `ChromeExtension` folder. The default location is
+
+```text
+%LOCALAPPDATA%\Programs\Pulsar Download Manager\ChromeExtension
+```
+
+**Firefox** — Download the signed `.xpi` from the v1.0.0 release assets. In **Add-ons Manager**, open the gear menu, choose **Install Add-on From File…** and select the XPI. Review the requested permissions and confirm.
+
+**Try it** — With Pulsar running, click a direct download link. The **Download File Info** window lets you choose a file name and location before the transfer starts.
+
+## Video and MP3
+
+1. Run **Install Pulsar video tools** from the Windows Start menu. If you already have yt-dlp, FFmpeg and Deno, use **Locate** in the Video window to select them.
+2. Play a video on a supported page and click **Download this video**.
+3. Choose a resolution and format, or select **MP3** from the audio options. Available formats vary by video.
+
+<details>
+<summary>What if the browser handles the download itself?</summary>
+
+Check that Pulsar is running in the system tray and that its extension is enabled in the browser profile you are using. If another download manager also captures links, temporarily disable its extension and retry a direct file link.
+
+</details>
+
+## Support
+
+For help, include your Windows version, browser version and the step where the issue occurred. Remove private download links and personal file paths from screenshots.
+
+**Rumi PK** · Development, design and engineering  
+[Email support](mailto:psrumi@yahoo.com) · [GitHub](https://github.com/Anwar-Parvej) · [Twitter](https://twitter.com/psrumi)
+
+**Proprietary software for personal, non-commercial use.** Read the [license and disclaimer](LICENSE.txt) before use.
+
+© 2026 Rumi PK. All rights reserved.
