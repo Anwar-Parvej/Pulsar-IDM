@@ -9,6 +9,10 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/raw/refs/heads/main/linux/pulsar-idm_1.0.0-alpha1_amd64.deb"><strong>Download for Linux (.deb · amd64)</strong></a> &nbsp; · &nbsp; <a href="linux/README.md">Alpha 1 — installation and test status</a>
+</p>
+
+<p align="center">
   <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases">All releases</a> · <a href="#installation">Installation</a> · <a href="#browser-setup">Browser setup</a> · <a href="#video-and-mp3">Video and MP3</a> · <a href="#support">Support</a>
 </p>
 
