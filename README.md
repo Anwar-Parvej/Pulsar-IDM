@@ -49,7 +49,7 @@ Compare the full hash with the installer entry in [SHA256SUMS.txt](SHA256SUMS.tx
 
 ## Browser setup
 
-The developer tested download capture on **Windows 10** with all four browsers below. Windows 11 x64 testing is pending.
+The developer tested download capture on **Windows 11** with Chrome, Firefox, Edge and Brave. Windows 10 testing is pending.
 
 | Browser | Open this address | Extension |
 | --- | --- | --- |
