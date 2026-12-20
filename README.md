@@ -3,11 +3,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases"><img src="assets/releases.png" width="174" alt="View releases"></a>
+  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/v1.0.0/Pulsar-Setup-v1.0.0-x64.exe"><img src="https://img.shields.io/badge/%E2%86%93_Download_for_Windows_x64-087F8C?style=for-the-badge" height="36" alt="Download Pulsar IDM v1.0.0 for Windows x64"></a>
+  &nbsp;
+  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/v1.0.0"><img src="https://img.shields.io/github/downloads/Anwar-Parvej/Pulsar-IDM/v1.0.0/Pulsar-Setup-v1.0.0-x64.exe?style=for-the-badge&amp;label=Downloads&amp;labelColor=102A43&amp;color=15B8CA&amp;displayAssetName=false" height="36" alt="Windows installer download count for v1.0.0"></a>
 </p>
 
 <p align="center">
-  <a href="#installation">Installation</a> · <a href="#browser-setup">Browser setup</a> · <a href="#video-and-mp3">Video and MP3</a> · <a href="#support">Support</a>
+  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases">All releases</a> · <a href="#installation">Installation</a> · <a href="#browser-setup">Browser setup</a> · <a href="#video-and-mp3">Video and MP3</a> · <a href="#support">Support</a>
 </p>
 
 **Pulsar IDM** sends downloads from your browser to a Windows desktop app. Choose a folder, start the transfer now or queue it for later. Each download has its own progress window, so you can keep browsing with the dashboard in the system tray.
@@ -23,7 +25,7 @@
 
 **Windows x64 · Desktop v1.0.0 · Browser extension v1.5.4**
 
-1. Open [Releases](https://github.com/Anwar-Parvej/Pulsar-IDM/releases). When v1.0.0 is available, expand **Assets** and download `Pulsar-Setup-v1.0.0-x64.exe`.
+1. [Download the Windows x64 installer](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/v1.0.0/Pulsar-Setup-v1.0.0-x64.exe) (`Pulsar-Setup-v1.0.0-x64.exe`, 75.83 MiB).
 2. Check the installer against the [SHA-256 checksums](SHA256SUMS.txt). The v1.0.0 installer is unsigned.
 3. Run the installer, review the license and launch **Pulsar Download Manager**.
 4. Connect your browser below. To download video or MP3 files, also install the [video tools](#video-and-mp3).
