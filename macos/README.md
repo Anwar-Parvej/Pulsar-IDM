@@ -1,19 +1,23 @@
-Pulsar IDM for macOS • 1.0.0 Alpha 1
+Pulsar IDM for macOS • 1.1.0 Alpha 2
 ====================================
 
-[**Download the universal ZIP**](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/macos-v1.0.0-alpha1/Pulsar-IDM-macOS-1.0.0-alpha1-universal.zip) · [Pre-release notes](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/macos-v1.0.0-alpha1)
+[**Download the universal ZIP**](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/macos-v1.1.0-alpha2/Pulsar-IDM-macOS-1.1.0-alpha2-universal.zip) · [Pre-release notes](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/macos-v1.1.0-alpha2)
 
 Verify the archive in Terminal from your download directory.
 
 ```sh
-shasum -a 256 Pulsar-IDM-macOS-1.0.0-alpha1-universal.zip
+shasum -a 256 Pulsar-IDM-macOS-1.1.0-alpha2-universal.zip
 ```
 
-Expected SHA-256 `3ab7c7c49d39b7ede2c7e499dcfa6c0adb0ac06864f7d80e0a38607970a65a37`
+Expected SHA-256 `a1d09aed6bb93e983252dc85d3426e0f670a24ed7c99c2af595625bb0cb03a1e`
 
 Experimental Universal 2 application for Apple Silicon and Intel. Targets macOS 12 or later. Cross-compiled and checked structurally. Launch, file permissions and browser integration have not been tested on a Mac.
 
 This ZIP has no Apple Developer ID signature or notarization. Gatekeeper may block the app. Leave macOS security protections enabled. If blocked, report the message and wait for a verified build.
+
+What's new in Alpha 2
+---------------------
+Adaptive validated HTTP range requests (1–32, default 16), smoothed decimal throughput and ETA, live connection rows, a thin turquoise range map, resizable progress window and improved dark appearance. Servers without usable ranges or validators fall back safely. Nine shared HTTP range regression tests and six engine fixture checks passed on Linux; macOS runtime remains unverified. Existing platform bridge and extension v1.5.4 remain; v1.5.7 is not verified on macOS.
 
 Getting started
 ---------------
