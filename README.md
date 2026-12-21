@@ -78,7 +78,7 @@ The developer previously tested download capture on **Windows 11** with Chrome, 
 %LOCALAPPDATA%\Programs\Pulsar Download Manager\ChromeExtension
 ```
 
-**Firefox** — Use a compatible signed Firefox extension (v1.5.7 for this build). The r11 release contains the Setup EXE only; a signed XPI is not included. In **Add-ons Manager**, open the gear menu, choose **Install Add-on From File…** and select the XPI. Review the requested permissions and confirm.
+**Firefox** — Download the [signed Firefox extension v1.5.7](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/v1.1.0-r11/Pulsar-IDM-1.5.7.xpi) from the current stable release (Firefox 142+). In **Add-ons Manager**, open the gear menu, choose **Install Add-on From File…** and select the XPI. Review the requested permissions and confirm.
 
 **Try it** — With Pulsar running, click a direct download link. The **Download File Info** window lets you choose a file name and location before the transfer starts.
 
