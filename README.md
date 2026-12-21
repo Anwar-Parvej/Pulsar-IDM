@@ -17,6 +17,16 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/macos-v1.0.0-alpha1/Pulsar-IDM-macOS-1.0.0-alpha1-universal.zip"><img src="https://img.shields.io/badge/%E2%86%93_Download_for_macOS-494190?style=for-the-badge&amp;logo=apple&amp;logoColor=white" height="36" alt="Download Pulsar IDM for macOS Alpha 1, Apple Silicon and Intel"></a>
+  &nbsp;
+  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/macos-v1.0.0-alpha1"><img src="https://img.shields.io/github/downloads/Anwar-Parvej/Pulsar-IDM/macos-v1.0.0-alpha1/Pulsar-IDM-macOS-1.0.0-alpha1-universal.zip?style=for-the-badge&amp;label=Downloads&amp;labelColor=102A43&amp;color=8875DB&amp;displayAssetName=false" height="36" alt="macOS Alpha 1 ZIP download count"></a>
+  <br>
+  <a href="macos/README.md">macOS Alpha 1 · Universal ZIP · Setup and test status</a>
+  <br>
+  <sub>Experimental · Not notarized · Mac testing pending</sub>
+</p>
+
+<p align="center">
   <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases">All releases</a> · <a href="#installation">Installation</a> · <a href="#browser-setup">Browser setup</a> · <a href="#video-and-mp3">Video and MP3</a> · <a href="#support">Support</a>
 </p>
 
@@ -87,7 +97,7 @@ Check that Pulsar is running in the system tray and that its extension is enable
 
 ## Support
 
-For help, include your Windows version, browser version and the step where the issue occurred. Remove private download links and personal file paths from screenshots.
+For help, include your operating system and version, browser version and the step where the issue occurred. Remove private download links and personal file paths from screenshots.
 
 **Rumi PK** · Development, design and engineering  
 [Email support](mailto:psrumi@yahoo.com) · [GitHub](https://github.com/Anwar-Parvej) · [Twitter](https://twitter.com/psrumi)
