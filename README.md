@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/v1.0.0/Pulsar-Setup-v1.0.0-x64.exe"><img src="https://img.shields.io/badge/%E2%86%93_Download_for_Windows_x64-087F8C?style=for-the-badge" height="36" alt="Download Pulsar IDM v1.0.0 for Windows x64"></a>
+  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/v1.1.0-r11/Pulsar-Setup-v1.1.0-r11-x64.exe"><img src="https://img.shields.io/badge/%E2%86%93_Download_for_Windows_x64-087F8C?style=for-the-badge" height="36" alt="Download Pulsar IDM v1.1.0-r11 for Windows x64"></a>
   &nbsp;
-  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/v1.0.0"><img src="https://img.shields.io/github/downloads/Anwar-Parvej/Pulsar-IDM/v1.0.0/Pulsar-Setup-v1.0.0-x64.exe?style=for-the-badge&amp;label=Downloads&amp;labelColor=102A43&amp;color=15B8CA&amp;displayAssetName=false" height="36" alt="Windows installer download count for v1.0.0"></a>
+  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/v1.1.0-r11"><img src="https://img.shields.io/github/downloads/Anwar-Parvej/Pulsar-IDM/v1.1.0-r11/Pulsar-Setup-v1.1.0-r11-x64.exe?style=for-the-badge&amp;label=Downloads&amp;labelColor=102A43&amp;color=15B8CA&amp;displayAssetName=false" height="36" alt="Windows installer download count for v1.1.0-r11"></a>
 </p>
 
 <p align="center">
@@ -41,10 +41,10 @@
 
 ## Installation
 
-**Windows x64 · Desktop v1.0.0 · Browser extension v1.5.4**
+**Windows x64 · Desktop v1.1.0-r11 · Browser extension v1.5.7**
 
-1. [Download the Windows x64 installer](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/v1.0.0/Pulsar-Setup-v1.0.0-x64.exe) (`Pulsar-Setup-v1.0.0-x64.exe`, 75.83 MiB).
-2. Check the installer against the [SHA-256 checksums](SHA256SUMS.txt). The v1.0.0 installer is unsigned.
+1. [Download the Windows x64 installer](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/v1.1.0-r11/Pulsar-Setup-v1.1.0-r11-x64.exe) (`Pulsar-Setup-v1.1.0-r11-x64.exe`, 87.5 MiB).
+2. Check the installer against the SHA-256 hash on the [v1.1.0-r11 release page](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/v1.1.0-r11). The installer is unsigned.
 3. Run the installer, review the license and launch **Pulsar Download Manager**.
 4. Connect your browser below. To download video or MP3 files, also install the [video tools](#video-and-mp3).
 
@@ -54,16 +54,16 @@
 Open PowerShell in the folder containing the downloaded installer and run
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\Pulsar-Setup-v1.0.0-x64.exe'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\Pulsar-Setup-v1.1.0-r11-x64.exe'
 ```
 
-Compare the full hash with the installer entry in [SHA256SUMS.txt](SHA256SUMS.txt). If the values differ, stop and download the installer again from Releases.
+Compare the full hash with the SHA-256 hash on the [v1.1.0-r11 release page](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/v1.1.0-r11). If the values differ, stop and download the installer again from Releases.
 
 </details>
 
 ## Browser setup
 
-The developer tested download capture on **Windows 11** with Chrome, Firefox, Edge and Brave. Windows 10 testing is pending.
+The developer previously tested download capture on **Windows 11** with Chrome, Firefox, Edge and Brave and reported successful r11 testing on Windows 11. Independent Windows runtime validation and fresh installations on other systems remain unverified.
 
 | Browser | Open this address | Extension |
 | --- | --- | --- |
@@ -78,7 +78,7 @@ The developer tested download capture on **Windows 11** with Chrome, Firefox, Ed
 %LOCALAPPDATA%\Programs\Pulsar Download Manager\ChromeExtension
 ```
 
-**Firefox** — Download the signed `.xpi` from the v1.0.0 release assets. In **Add-ons Manager**, open the gear menu, choose **Install Add-on From File…** and select the XPI. Review the requested permissions and confirm.
+**Firefox** — Use a compatible signed Firefox extension (v1.5.7 for this build). The r11 release contains the Setup EXE only; a signed XPI is not included. In **Add-ons Manager**, open the gear menu, choose **Install Add-on From File…** and select the XPI. Review the requested permissions and confirm.
 
 **Try it** — With Pulsar running, click a direct download link. The **Download File Info** window lets you choose a file name and location before the transfer starts.
 
