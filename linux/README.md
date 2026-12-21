@@ -1,6 +1,6 @@
 # Pulsar IDM for Linux · Alpha 1
 
-[**Download the amd64 installer**](https://github.com/Anwar-Parvej/Pulsar-IDM/raw/refs/heads/main/linux/pulsar-idm_1.0.0-alpha1_amd64.deb) · 1.0.0~alpha1 · unsigned preview
+[**Download the amd64 installer**](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/linux-v1.0.0-alpha1/pulsar-idm_1.0.0-alpha1_amd64.deb) · 1.0.0~alpha1 · unsigned preview
 
 This native Linux edition puts file downloads, a persistent queue and optional media tools in one desktop window. Each transfer has its own progress dialog. Use **Download Later** to queue a job or schedule a time while Pulsar is running. Choose a numbered copy or replace an existing file after the new download succeeds.
 
