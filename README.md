@@ -9,7 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/raw/refs/heads/main/linux/pulsar-idm_1.0.0-alpha1_amd64.deb"><img src="https://img.shields.io/badge/%E2%86%93_Download_for_Linux_amd64-AC490E?style=for-the-badge&amp;logo=linux&amp;logoColor=white" height="36" alt="Download Pulsar IDM for Linux amd64 (.deb), Alpha 1"></a>
+  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/linux-v1.0.0-alpha1/pulsar-idm_1.0.0-alpha1_amd64.deb"><img src="https://img.shields.io/badge/%E2%86%93_Download_for_Linux_amd64-AC490E?style=for-the-badge&amp;logo=linux&amp;logoColor=white" height="36" alt="Download Pulsar IDM for Linux amd64 (.deb), Alpha 1"></a>
+  &nbsp;
+  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/linux-v1.0.0-alpha1"><img src="https://img.shields.io/github/downloads/Anwar-Parvej/Pulsar-IDM/linux-v1.0.0-alpha1/pulsar-idm_1.0.0-alpha1_amd64.deb?style=for-the-badge&amp;label=Downloads&amp;labelColor=102A43&amp;color=F59E0B&amp;displayAssetName=false" height="36" alt="Linux installer download count for Alpha 1"></a>
   <br>
   <a href="linux/README.md">Linux Alpha 1 · .deb · Installation and test status</a>
 </p>
