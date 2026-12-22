@@ -9,19 +9,19 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/linux-v1.1.0-alpha2/pulsar-idm_1.1.0-alpha2_amd64.deb"><img src="https://img.shields.io/badge/%E2%86%93_Download_for_Linux_amd64-AC490E?style=for-the-badge&amp;logo=linux&amp;logoColor=white" height="36" alt="Download Pulsar IDM for Linux amd64 (.deb), Alpha 2"></a>
+  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/linux-v1.1.0-alpha2-r01/pulsar-idm_1.1.0-alpha2-r01_amd64.deb"><img src="https://img.shields.io/badge/%E2%86%93_Download_for_Linux_amd64-AC490E?style=for-the-badge&amp;logo=linux&amp;logoColor=white" height="36" alt="Download Pulsar IDM for Linux amd64 (.deb), Alpha 2 r01"></a>
   &nbsp;
-  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/linux-v1.1.0-alpha2"><img src="https://img.shields.io/github/downloads/Anwar-Parvej/Pulsar-IDM/linux-v1.1.0-alpha2/pulsar-idm_1.1.0-alpha2_amd64.deb?style=for-the-badge&amp;label=Downloads&amp;labelColor=102A43&amp;color=F59E0B&amp;displayAssetName=false" height="36" alt="Linux installer download count for Alpha 2"></a>
+  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/linux-v1.1.0-alpha2-r01"><img src="https://img.shields.io/github/downloads/Anwar-Parvej/Pulsar-IDM/linux-v1.1.0-alpha2-r01/pulsar-idm_1.1.0-alpha2-r01_amd64.deb?style=for-the-badge&amp;label=Downloads&amp;labelColor=102A43&amp;color=F59E0B&amp;displayAssetName=false" height="36" alt="Linux installer download count for Alpha 2 r01"></a>
   <br>
-  <a href="linux/README.md">Linux Alpha 2 · .deb · Installation and test status</a>
+  <a href="linux/README.md">Linux Alpha 2 r01 · .deb · Installation and test status</a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/macos-v1.1.0-alpha2/Pulsar-IDM-macOS-1.1.0-alpha2-universal.zip"><img src="https://img.shields.io/badge/%E2%86%93_Download_for_macOS-494190?style=for-the-badge&amp;logo=apple&amp;logoColor=white" height="36" alt="Download Pulsar IDM for macOS Alpha 2, Apple Silicon and Intel"></a>
+  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/macos-v1.1.0-alpha2-r01/Pulsar-IDM-macOS-1.1.0-alpha2-r01-universal.zip"><img src="https://img.shields.io/badge/%E2%86%93_Download_for_macOS-494190?style=for-the-badge&amp;logo=apple&amp;logoColor=white" height="36" alt="Download Pulsar IDM for macOS Alpha 2 r01, Apple Silicon and Intel"></a>
   &nbsp;
-  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/macos-v1.1.0-alpha2"><img src="https://img.shields.io/github/downloads/Anwar-Parvej/Pulsar-IDM/macos-v1.1.0-alpha2/Pulsar-IDM-macOS-1.1.0-alpha2-universal.zip?style=for-the-badge&amp;label=Downloads&amp;labelColor=102A43&amp;color=8875DB&amp;displayAssetName=false" height="36" alt="macOS Alpha 2 ZIP download count"></a>
+  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/macos-v1.1.0-alpha2-r01"><img src="https://img.shields.io/github/downloads/Anwar-Parvej/Pulsar-IDM/macos-v1.1.0-alpha2-r01/Pulsar-IDM-macOS-1.1.0-alpha2-r01-universal.zip?style=for-the-badge&amp;label=Downloads&amp;labelColor=102A43&amp;color=8875DB&amp;displayAssetName=false" height="36" alt="macOS Alpha 2 r01 ZIP download count"></a>
   <br>
-  <a href="macos/README.md">macOS Alpha 2 · Universal ZIP · Setup and test status</a>
+  <a href="macos/README.md">macOS Alpha 2 r01 · Universal ZIP · Setup and test status</a>
   <br>
   <sub>Experimental · Not notarized · Mac testing pending</sub>
 </p>
