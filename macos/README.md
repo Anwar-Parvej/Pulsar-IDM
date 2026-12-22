@@ -1,23 +1,23 @@
-Pulsar IDM for macOS • 1.1.0 Alpha 2
+Pulsar IDM for macOS • 1.1.0 Alpha 2 r01
 ====================================
 
-[**Download the universal ZIP**](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/macos-v1.1.0-alpha2/Pulsar-IDM-macOS-1.1.0-alpha2-universal.zip) · [Pre-release notes](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/macos-v1.1.0-alpha2)
+[**Download the universal ZIP**](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/macos-v1.1.0-alpha2-r01/Pulsar-IDM-macOS-1.1.0-alpha2-r01-universal.zip) · [Pre-release notes](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/macos-v1.1.0-alpha2-r01)
 
 Verify the archive in Terminal from your download directory.
 
 ```sh
-shasum -a 256 Pulsar-IDM-macOS-1.1.0-alpha2-universal.zip
+shasum -a 256 Pulsar-IDM-macOS-1.1.0-alpha2-r01-universal.zip
 ```
 
-Expected SHA-256 `a1d09aed6bb93e983252dc85d3426e0f670a24ed7c99c2af595625bb0cb03a1e`
+Expected SHA-256 `536572a13316b73be19cba461444180935791bc52fd2ef8a4e51766b2aef5fa7`
 
 Experimental Universal 2 application for Apple Silicon and Intel. Targets macOS 12 or later. Cross-compiled and checked structurally. Launch, file permissions and browser integration have not been tested on a Mac.
 
 This ZIP has no Apple Developer ID signature or notarization. Gatekeeper may block the app. Leave macOS security protections enabled. If blocked, report the message and wait for a verified build.
 
-What's new in Alpha 2
+What's new in Alpha 2 r01
 ---------------------
-Adaptive validated HTTP range requests (1–32, default 16), smoothed decimal throughput and ETA, live connection rows, a thin turquoise range map, resizable progress window and improved dark appearance. Servers without usable ranges or validators fall back safely. Nine shared HTTP range regression tests and six engine fixture checks passed on Linux; macOS runtime remains unverified. Existing platform bridge and extension v1.5.4 remain; v1.5.7 is not verified on macOS.
+Adaptive validated HTTP range requests (1–32, default 16), smoothed decimal throughput and ETA, live connection rows, a thin turquoise range map, resizable progress window and improved dark appearance. Servers without usable ranges or validators fall back safely. Nine shared HTTP range regression tests and six engine fixture checks passed on Linux; macOS runtime remains unverified. The Chromium 1.5.7 runtime and original signed Firefox 1.5.7 XPI from Windows r11 are bundled unchanged. The native bridge now uses expiring one-time tokens across separate browser ports, page-file review and confirmed link renewal for inactive direct jobs (restarts from the beginning). The extension worker was tested with mock browser APIs on Linux; actual Mac native messaging and browser capture remain unverified.
 
 Getting started
 ---------------
@@ -32,7 +32,7 @@ Optional media and browser integration
 --------------------------------------
 Media presets require current yt-dlp and FFmpeg installed in standard Homebrew locations. The resolutions are preferences. Results depend on site support and available formats. Only download content you have permission to save.
 
-Keep Pulsar open. Click Browsers and confirm Register to write per-user native host manifests. For Chrome, Edge or Brave, enable Developer mode on the browser's Extensions page and load the ChromeExtension directory shown in Finder with Load unpacked. For Firefox use the [signed Pulsar 1.5.4 XPI](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/v1.0.0/Pulsar-IDM-1.5.4.xpi) from the Windows v1.0.0 release. Restart your browser. Test with a small public file. Extensions can read pages and manage downloads. Safari is not included.
+Keep Pulsar open. Click Browsers and confirm Register to write per-user native host manifests. For Chrome, Edge or Brave, enable Developer mode on the browser's Extensions page and load the ChromeExtension directory shown in Finder with Load unpacked. For Firefox 142+ use the bundled `Pulsar-IDM-1.5.7.xpi` in the app's Contents/Resources folder or the [same original signed Pulsar 1.5.7 XPI](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/v1.1.0-r11/Pulsar-IDM-1.5.7.xpi) from Windows r11. Restart your browser. Test with a small public file. Extensions can read pages and manage downloads. Safari is not included.
 
 Local data and removal
 ----------------------
