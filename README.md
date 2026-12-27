@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/v1.1.0-r12/Pulsar-Setup-v1.1.0-r12-x64.exe"><img src="https://img.shields.io/badge/%E2%86%93_Download_for_Windows_x64-087F8C?style=for-the-badge" height="36" alt="Download Pulsar IDM v1.1.0-r12 for Windows x64"></a>
+  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/v1.1.0-r15/Pulsar-Setup-v1.1.0-r15-x64.exe"><img src="https://img.shields.io/badge/%E2%86%93_Download_for_Windows_x64-087F8C?style=for-the-badge" height="36" alt="Download Pulsar IDM v1.1.0-r15 for Windows x64"></a>
   &nbsp;
-  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/v1.1.0-r12"><img src="https://img.shields.io/github/downloads/Anwar-Parvej/Pulsar-IDM/v1.1.0-r12/Pulsar-Setup-v1.1.0-r12-x64.exe?style=for-the-badge&amp;label=Downloads&amp;labelColor=102A43&amp;color=15B8CA&amp;displayAssetName=false" height="36" alt="Windows installer download count for v1.1.0-r12"></a>
+  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/v1.1.0-r15"><img src="https://img.shields.io/github/downloads/Anwar-Parvej/Pulsar-IDM/v1.1.0-r15/Pulsar-Setup-v1.1.0-r15-x64.exe?style=for-the-badge&amp;label=Downloads&amp;labelColor=102A43&amp;color=15B8CA&amp;displayAssetName=false" height="36" alt="Windows installer download count for v1.1.0-r15"></a>
 </p>
 
 <p align="center">
@@ -30,7 +30,7 @@
   <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases">All releases</a> · <a href="#installation">Installation</a> · <a href="#browser-setup">Browser setup</a> · <a href="#video-and-mp3">Video and MP3</a> · <a href="#support">Support</a>
 </p>
 
-**Pulsar IDM** sends downloads from your browser to a Windows desktop app. Choose a folder, start the transfer now or queue it for later. Each download has its own progress window, so you can keep browsing with the dashboard in the system tray.
+**Pulsar IDM** sends downloads from your browser to a Windows desktop app. Choose a folder, start the transfer now or queue it for later. Each download has its own progress window, which can be minimized to the taskbar or system tray and automatically closes after successful completion.
 
 | When you want to… | Use |
 | --- | --- |
@@ -39,12 +39,19 @@
 | Avoid overwriting a file | Keep a numbered copy or replace the existing file after the download. |
 | Find a finished download | Select **Open file** or **Open folder** in the completion window. |
 
+## What's new in r15 (Windows)
+
+- Separate **Minimize** and **↓ Tray** controls, with per-transfer restore.
+- Category-folder remembering enabled by default.
+- Live connection details collapsed until **See details** is selected.
+- Progress windows automatically close after successful finalization; the optional completion dialog remains.
+
 ## Installation
 
-**Windows x64 · Installer v1.1.0-r12 (r11 desktop payload) · Browser extension v1.5.7**
+**Windows x64 · Installer v1.1.0-r15 · Browser extension v1.5.7**
 
-1. [Download the Windows x64 installer](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/v1.1.0-r12/Pulsar-Setup-v1.1.0-r12-x64.exe) (`Pulsar-Setup-v1.1.0-r12-x64.exe`, 87.8 MiB).
-2. Check the installer against the SHA-256 hash on the [v1.1.0-r12 release page](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/v1.1.0-r12). The installer is unsigned.
+1. [Download the Windows x64 installer](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/v1.1.0-r15/Pulsar-Setup-v1.1.0-r15-x64.exe) (`Pulsar-Setup-v1.1.0-r15-x64.exe`, 87.69 MiB).
+2. Check the installer against the SHA-256 hash on the [v1.1.0-r15 release page](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/v1.1.0-r15). The installer is unsigned.
 3. Open Setup normally (no Run as administrator), review the license and launch **Pulsar Download Manager**. If the old copy is in Program Files, Settings → Apps must remove it first; that removal may ask for administrator permission once.
 4. Connect your browser below. To download video or MP3 files, also install the [video tools](#video-and-mp3).
 
@@ -54,16 +61,16 @@
 Open PowerShell in the folder containing the downloaded installer and run
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\Pulsar-Setup-v1.1.0-r12-x64.exe'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\Pulsar-Setup-v1.1.0-r15-x64.exe'
 ```
 
-Compare the full hash with the SHA-256 hash on the [v1.1.0-r12 release page](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/v1.1.0-r12). If the values differ, stop and download the installer again from Releases.
+Compare the full hash with the SHA-256 hash on the [v1.1.0-r15 release page](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/v1.1.0-r15). If the values differ, stop and download the installer again from Releases.
 
 </details>
 
 ## Browser setup
 
-The developer reported normal installation, reinstall and Chrome/Firefox download capture on **Windows 11** with r12; protected-folder detection also passed. Chrome, Firefox, Edge and Brave were tested on r11. Other Windows versions and Edge/Brave with r12 remain unverified.
+The developer confirmed all 10 r15 acceptance tests on **Windows 11**, including Chrome/Firefox capture, pause/resume, tray restoration, remembered folders, collapsed connection details, multiple downloads and automatic closure of completed transfer windows. Chrome, Firefox, Edge and Brave were tested on r11. Other Windows versions and Edge/Brave on r15 remain unverified.
 
 | Browser | Open this address | Extension |
 | --- | --- | --- |
@@ -78,7 +85,7 @@ The developer reported normal installation, reinstall and Chrome/Firefox downloa
 %LOCALAPPDATA%\Programs\Pulsar Download Manager\ChromeExtension
 ```
 
-**Firefox** — Download the [signed Firefox extension v1.5.7](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/v1.1.0-r11/Pulsar-IDM-1.5.7.xpi) from its original r11 release (Firefox 142+); the identical signed XPI is bundled with r12. In **Add-ons Manager**, open the gear menu, choose **Install Add-on From File…** and select the XPI. Review the requested permissions and confirm.
+**Firefox** — Download the [signed Firefox extension v1.5.7](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/v1.1.0-r11/Pulsar-IDM-1.5.7.xpi) from its original r11 release (Firefox 142+); the identical signed XPI is bundled with r15. In **Add-ons Manager**, open the gear menu, choose **Install Add-on From File…** and select the XPI. Review the requested permissions and confirm.
 
 **Try it** — With Pulsar running, click a direct download link. The **Download File Info** window lets you choose a file name and location before the transfer starts.
 
