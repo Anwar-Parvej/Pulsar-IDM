@@ -1,23 +1,29 @@
-Pulsar IDM for macOS • 1.1.0 Alpha 2 r01
+Pulsar IDM for macOS • 1.1.0 Alpha 2 r02
 ====================================
 
-[**Download the universal ZIP**](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/macos-v1.1.0-alpha2-r01/Pulsar-IDM-macOS-1.1.0-alpha2-r01-universal.zip) · [Pre-release notes](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/macos-v1.1.0-alpha2-r01)
+[**Download the universal ZIP**](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/macos-v1.1.0-alpha2-r02/Pulsar-IDM-macOS-1.1.0-alpha2-r02-universal.zip) · [Pre-release notes](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/macos-v1.1.0-alpha2-r02)
 
 Verify the archive in Terminal from your download directory.
 
 ```sh
-shasum -a 256 Pulsar-IDM-macOS-1.1.0-alpha2-r01-universal.zip
+shasum -a 256 Pulsar-IDM-macOS-1.1.0-alpha2-r02-universal.zip
 ```
 
-Expected SHA-256 `536572a13316b73be19cba461444180935791bc52fd2ef8a4e51766b2aef5fa7`
+Expected SHA-256 `94068e54976d9b0b5987f5e08b0f4b73b30f72f9f319e5fbd05c4d60718d1bf9`
 
-Experimental Universal 2 application for Apple Silicon and Intel. Targets macOS 12 or later. Cross-compiled and checked structurally. Launch, file permissions and browser integration have not been tested on a Mac.
+Experimental Universal 2 application for Apple Silicon and Intel. Targets macOS 12 or later. Built natively with Apple SDK on a macOS 15 arm64 GitHub Actions runner. Verified both Intel and Apple Silicon slices in the app, host and worker, ZIP integrity, executable permissions and bundle metadata. GUI launch, actual installation, Intel runtime, menu bar and browser integration remain unverified.
 
 This ZIP has no Apple Developer ID signature or notarization. Gatekeeper may block the app. Leave macOS security protections enabled. If blocked, report the message and wait for a verified build.
 
-What's new in Alpha 2 r01
----------------------
-Adaptive validated HTTP range requests (1–32, default 16), smoothed decimal throughput and ETA, live connection rows, a thin turquoise range map, resizable progress window and improved dark appearance. Servers without usable ranges or validators fall back safely. Nine shared HTTP range regression tests and six engine fixture checks passed on Linux; macOS runtime remains unverified. The Chromium 1.5.7 runtime and original signed Firefox 1.5.7 XPI from Windows r11 are bundled unchanged. The native bridge now uses expiring one-time tokens across separate browser ports, page-file review and confirmed link renewal for inactive direct jobs (restarts from the beginning). The extension worker was tested with mock browser APIs on Linux; actual Mac native messaging and browser capture remain unverified.
+What's new in Alpha 2 r02
+--------------------------
+
+- Separate To menu bar progress control and restore from the Pulsar menu; regular Dock minimization remains available.
+- Remember category folder checked by default in the save panel.
+- Connection details start collapsed; use See details or Hide details.
+- Progress window closes on successful completion.
+
+Retained from Alpha 2 r01: Adaptive validated HTTP range requests (1–32, default 16), smoothed decimal throughput and ETA, live connection rows, a thin turquoise range map, resizable progress window and improved dark appearance. Servers without usable ranges or validators fall back safely. Nine loopback range-worker regression cases passed on the native macOS arm64 CI runner; prior engine fixture checks were on Linux. The application GUI and Intel runtime remain unverified. The Chromium 1.5.7 runtime and original signed Firefox 1.5.7 XPI from Windows r11 are bundled unchanged. The native bridge now uses expiring one-time tokens across separate browser ports, page-file review and confirmed link renewal for inactive direct jobs (restarts from the beginning). The unchanged extension worker was tested with mock browser APIs on the macOS CI runner; actual Mac native messaging and browser capture remain unverified.
 
 Getting started
 ---------------
