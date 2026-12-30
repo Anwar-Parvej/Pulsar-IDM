@@ -16,19 +16,19 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/linux-v1.1.0-alpha2-r03/pulsar-idm_1.1.0-alpha2-r03_amd64.deb"><img src="https://img.shields.io/badge/%E2%86%93_Download_for_Linux_amd64-AC490E?style=for-the-badge&amp;logo=linux&amp;logoColor=white" height="36" alt="Download Pulsar IDM for Linux amd64 (.deb), Alpha 2 r03"></a>
+  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/linux-v1.1.0-alpha2-r04/pulsar-idm_1.1.0-alpha2-r04_amd64.deb"><img src="https://img.shields.io/badge/%E2%86%93_Download_for_Linux_amd64-AC490E?style=for-the-badge&amp;logo=linux&amp;logoColor=white" height="36" alt="Download Pulsar IDM for Linux amd64 (.deb), Alpha 2 r04"></a>
   &nbsp;
-  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/linux-v1.1.0-alpha2-r03"><img src="https://img.shields.io/github/downloads/Anwar-Parvej/Pulsar-IDM/linux-v1.1.0-alpha2-r03/pulsar-idm_1.1.0-alpha2-r03_amd64.deb?style=for-the-badge&amp;label=Downloads&amp;labelColor=102A43&amp;color=F59E0B&amp;displayAssetName=false" height="36" alt="Linux installer download count for Alpha 2 r03"></a>
+  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/linux-v1.1.0-alpha2-r04"><img src="https://img.shields.io/github/downloads/Anwar-Parvej/Pulsar-IDM/linux-v1.1.0-alpha2-r04/pulsar-idm_1.1.0-alpha2-r04_amd64.deb?style=for-the-badge&amp;label=Downloads&amp;labelColor=102A43&amp;color=F59E0B&amp;displayAssetName=false" height="36" alt="Linux installer download count for Alpha 2 r04"></a>
   <br>
-  <a href="linux/README.md">Linux Alpha 2 r03 · .deb · Installation and test status</a>
+  <a href="linux/README.md">Linux Alpha 2 r04 · .deb · Installation and test status</a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/macos-v1.1.0-alpha2-r03/Pulsar-IDM-macOS-1.1.0-alpha2-r03-universal.zip"><img src="https://img.shields.io/badge/%E2%86%93_Download_for_macOS-494190?style=for-the-badge&amp;logo=apple&amp;logoColor=white" height="36" alt="Download Pulsar IDM for macOS Alpha 2 r03, Apple Silicon and Intel"></a>
+  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/macos-v1.1.0-alpha2-r04/Pulsar-IDM-macOS-1.1.0-alpha2-r04-universal.zip"><img src="https://img.shields.io/badge/%E2%86%93_Download_for_macOS-494190?style=for-the-badge&amp;logo=apple&amp;logoColor=white" height="36" alt="Download Pulsar IDM for macOS Alpha 2 r04, Apple Silicon and Intel"></a>
   &nbsp;
-  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/macos-v1.1.0-alpha2-r03"><img src="https://img.shields.io/github/downloads/Anwar-Parvej/Pulsar-IDM/macos-v1.1.0-alpha2-r03/Pulsar-IDM-macOS-1.1.0-alpha2-r03-universal.zip?style=for-the-badge&amp;label=Downloads&amp;labelColor=102A43&amp;color=8875DB&amp;displayAssetName=false" height="36" alt="macOS Alpha 2 r03 ZIP download count"></a>
+  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/macos-v1.1.0-alpha2-r04"><img src="https://img.shields.io/github/downloads/Anwar-Parvej/Pulsar-IDM/macos-v1.1.0-alpha2-r04/Pulsar-IDM-macOS-1.1.0-alpha2-r04-universal.zip?style=for-the-badge&amp;label=Downloads&amp;labelColor=102A43&amp;color=8875DB&amp;displayAssetName=false" height="36" alt="macOS Alpha 2 r04 ZIP download count"></a>
   <br>
-  <a href="macos/README.md">macOS Alpha 2 r03 · Universal ZIP · Setup and test status</a>
+  <a href="macos/README.md">macOS Alpha 2 r04 · Universal ZIP · Setup and test status</a>
   <br>
   <sub>Native CI build · Experimental · Not notarized · Mac desktop testing pending</sub>
 </p>
@@ -65,7 +65,7 @@
 
 ## Linux and macOS previews
 
-Alpha 2 r03 is now available for Linux x64 and macOS Universal (Intel + Apple Silicon). Both were built with native toolchains on GitHub Actions; published asset checksums match the CI outputs. Both include live progress titles and movable rings. Linux supports individual rings for concurrent transfers. macOS handles one active transfer at a time. Linux passed automated offscreen GUI and local engine checks; macOS passed native arm64 range-worker checks and universal architecture validation. Real Linux/macOS desktop installations and browser handoff remain unverified. These are **pre-releases**, not full Windows feature parity. Proprietary source is kept private.
+Alpha 2 r04 brings concurrent downloads, individual floating rings, live progress titles and Studio controls to Linux amd64 and macOS Universal. Use Studio to schedule queues, adjust speed limits and verify files. Both **pre-releases** passed automated transfer and offscreen UI tests. Desktop installation and live browser capture still need testing. See the platform guides above for requirements and SHA-256 checksums.
 
 ## Installation
 
