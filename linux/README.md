@@ -1,21 +1,14 @@
-# Pulsar IDM for Linux · Alpha 2 r03
+# Pulsar IDM for Linux · Alpha 2 r04
 
-[**Download the amd64 installer**](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/linux-v1.1.0-alpha2-r03/pulsar-idm_1.1.0-alpha2-r03_amd64.deb) · 1.1.0-alpha2-r03 · unsigned preview
+[**Download the amd64 installer**](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/linux-v1.1.0-alpha2-r04/pulsar-idm_1.1.0-alpha2-r04_amd64.deb) · 1.1.0-alpha2-r04 · unsigned preview
 
-This native Linux edition puts file downloads, a persistent queue and optional media tools in one desktop window. Each transfer has its own progress dialog. Use **Download Later** to queue a job or schedule a time while Pulsar is running. Choose a numbered copy or replace an existing file after the new download succeeds.
+## What's new in Alpha 2 r04
 
-## What's new in Alpha 2 r03
+Open **Studio** to set speed limits, schedule named queues, manage playlists, verify files and back up settings. Multiple transfers can run together. Each has a movable progress ring. Click × on a ring to hide it while the download continues. The title shows the filename and percentage when the total size is known.
 
-The title bar shows the percentage and filename when the total size is known. Drag the ring to move it, double-click for details, or click × to hide it without interrupting the download. Use **Floating rings** on the dashboard.
+Quit the previous version and back up your profile before upgrading. Enable login startup in Studio if desired. Keep Pulsar running for scheduled jobs. Stop & Keep preserves partial data. Resume depends on the server and transfer type. Quotas are estimates, speed changes apply at the next start, FTP is anonymous and some Bengali labels remain in English.
 
-### Retained from Alpha 2 r02
-
-- Separate minimize-to-tray action, with restore from the tray's Download windows submenu (normal minimize fallback if no tray is available).
-- Remember category folder checked by default; uncheck when a one-off save location should not be remembered.
-- Connection details initially collapsed; See details / Hide details expands and collapses diagnostic rows.
-- A successful transfer automatically closes its progress window; the optional completion dialog remains.
-
-Retained from Alpha 2 r01: Adaptive validated HTTP range requests (1–32, default 16), smoothed decimal throughput and ETA, live connection rows, thin turquoise range map, resizable progress dialog and improved dark theme. Servers without usable ranges or validators fall back safely. The Chromium 1.5.7 runtime and original signed Firefox 1.5.7 XPI from Windows r11 are bundled unchanged. The native bridge now supports expiring one-time tokens across separate ports, page-file review, and confirmed link renewal for inactive direct jobs without partial data.
+Automated offscreen checks covered parallel downloads, floating rings, pause, queue restoration and file integrity. Local HTTP tests reached 16 and 32 concurrent connections. Real desktop installation, browser capture, tray behavior and live media sites still need hands-on testing.
 
 ## Install
 
@@ -24,13 +17,13 @@ Targets current Debian-family x64 desktops with glibc 2.39 or later and Qt 5.15 
 Download the package, open a terminal in its folder and check the file before installing.
 
 ```sh
-echo '489ab7f1e26efcbb82d0e6681ee151e9461ed52c2475d4d0a10538973f18e9f7  pulsar-idm_1.1.0-alpha2-r03_amd64.deb' | sha256sum -c -
+echo '96103188b303ec7f547829652a5f853b84d6920fc1f834339b0a49a51bc8eb4b  pulsar-idm_1.1.0-alpha2-r04_amd64.deb' | sha256sum -c -
 ```
 
 Continue only if the result is **OK**.
 
 ```sh
-sudo apt install ./pulsar-idm_1.1.0-alpha2-r03_amd64.deb
+sudo apt install ./pulsar-idm_1.1.0-alpha2-r04_amd64.deb
 pulsar-idm
 ```
 
@@ -44,9 +37,7 @@ Restart the browser after installation. The package installs native messaging ma
 - **Firefox 142+** — Use `/usr/share/pulsar-idm/Pulsar-IDM-1.5.7.xpi` or the [same original signed 1.5.7 extension](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/v1.1.0-r11/Pulsar-IDM-1.5.7.xpi). If downloaded to disk, open Add-ons Manager and choose **Install Add-on From File**.
 - Test a direct link. If the dialog does not appear, use **Add URL**. Sandboxed browser packages such as Snap or Flatpak may restrict native messaging. The desktop app does not import your browser cookies.
 
-## Test status and removal
-
-Nine shared HTTP range regression cases passed, with actual peak 16 and 32 concurrent requests and byte-identical output. Automated Linux checks with a local HTTP server covered file contents, pause and range resume, queue restoration, destination conflicts, replacement, MP4, MP3 and native host messages across separate real Linux processes, including replay rejection, confirmed renewal and partial-data rejection. The exact bundled extension worker was tested with mock browser APIs. The r03 packaged executable was tested after extraction with Qt running offscreen on Ubuntu 24.04, including the default folder checkbox, collapsed details and automatic completion window transition. The published package checksum was independently matched against CI. Clean installation, real browser capture, live media sites, tray behavior and window focus still need desktop testing.
+## Local data and removal
 
 The queue stores URLs and destination paths locally under `$XDG_DATA_HOME/RumiPK/Pulsar-IDM` (normally `~/.local/share/RumiPK/Pulsar-IDM`). Avoid sharing queue files or private links. Exit Pulsar, remove the browser extension and run `sudo apt purge pulsar-idm` to uninstall. Personal downloads and user data remain.
 
