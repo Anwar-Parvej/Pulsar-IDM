@@ -9,19 +9,26 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/linux-v1.1.0-alpha2-r02/pulsar-idm_1.1.0-alpha2-r02_amd64.deb"><img src="https://img.shields.io/badge/%E2%86%93_Download_for_Linux_amd64-AC490E?style=for-the-badge&amp;logo=linux&amp;logoColor=white" height="36" alt="Download Pulsar IDM for Linux amd64 (.deb), Alpha 2 r02"></a>
+  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/v1.1.0-r18/Pulsar-Setup-v1.1.0-r18-x64.exe"><img src="https://img.shields.io/badge/%E2%86%93_Windows_r18_preview-4053AC?style=for-the-badge" height="36" alt="Download Pulsar IDM v1.1.0-r18 for Windows x64"></a>
   &nbsp;
-  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/linux-v1.1.0-alpha2-r02"><img src="https://img.shields.io/github/downloads/Anwar-Parvej/Pulsar-IDM/linux-v1.1.0-alpha2-r02/pulsar-idm_1.1.0-alpha2-r02_amd64.deb?style=for-the-badge&amp;label=Downloads&amp;labelColor=102A43&amp;color=F59E0B&amp;displayAssetName=false" height="36" alt="Linux installer download count for Alpha 2 r02"></a>
-  <br>
-  <a href="linux/README.md">Linux Alpha 2 r02 · .deb · Installation and test status</a>
+  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/v1.1.0-r18"><img src="https://img.shields.io/github/downloads/Anwar-Parvej/Pulsar-IDM/v1.1.0-r18/Pulsar-Setup-v1.1.0-r18-x64.exe?style=for-the-badge&amp;label=Downloads&amp;labelColor=102A43&amp;color=15B8CA&amp;displayAssetName=false" height="36" alt="Windows r18 preview download count for v1.1.0-r18"></a>
+  <br><sub>Windows r18 preview · Windows r15 remains the stable download above</sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/macos-v1.1.0-alpha2-r02/Pulsar-IDM-macOS-1.1.0-alpha2-r02-universal.zip"><img src="https://img.shields.io/badge/%E2%86%93_Download_for_macOS-494190?style=for-the-badge&amp;logo=apple&amp;logoColor=white" height="36" alt="Download Pulsar IDM for macOS Alpha 2 r02, Apple Silicon and Intel"></a>
+  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/linux-v1.1.0-alpha2-r03/pulsar-idm_1.1.0-alpha2-r03_amd64.deb"><img src="https://img.shields.io/badge/%E2%86%93_Download_for_Linux_amd64-AC490E?style=for-the-badge&amp;logo=linux&amp;logoColor=white" height="36" alt="Download Pulsar IDM for Linux amd64 (.deb), Alpha 2 r03"></a>
   &nbsp;
-  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/macos-v1.1.0-alpha2-r02"><img src="https://img.shields.io/github/downloads/Anwar-Parvej/Pulsar-IDM/macos-v1.1.0-alpha2-r02/Pulsar-IDM-macOS-1.1.0-alpha2-r02-universal.zip?style=for-the-badge&amp;label=Downloads&amp;labelColor=102A43&amp;color=8875DB&amp;displayAssetName=false" height="36" alt="macOS Alpha 2 r02 ZIP download count"></a>
+  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/linux-v1.1.0-alpha2-r03"><img src="https://img.shields.io/github/downloads/Anwar-Parvej/Pulsar-IDM/linux-v1.1.0-alpha2-r03/pulsar-idm_1.1.0-alpha2-r03_amd64.deb?style=for-the-badge&amp;label=Downloads&amp;labelColor=102A43&amp;color=F59E0B&amp;displayAssetName=false" height="36" alt="Linux installer download count for Alpha 2 r03"></a>
   <br>
-  <a href="macos/README.md">macOS Alpha 2 r02 · Universal ZIP · Setup and test status</a>
+  <a href="linux/README.md">Linux Alpha 2 r03 · .deb · Installation and test status</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/macos-v1.1.0-alpha2-r03/Pulsar-IDM-macOS-1.1.0-alpha2-r03-universal.zip"><img src="https://img.shields.io/badge/%E2%86%93_Download_for_macOS-494190?style=for-the-badge&amp;logo=apple&amp;logoColor=white" height="36" alt="Download Pulsar IDM for macOS Alpha 2 r03, Apple Silicon and Intel"></a>
+  &nbsp;
+  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/macos-v1.1.0-alpha2-r03"><img src="https://img.shields.io/github/downloads/Anwar-Parvej/Pulsar-IDM/macos-v1.1.0-alpha2-r03/Pulsar-IDM-macOS-1.1.0-alpha2-r03-universal.zip?style=for-the-badge&amp;label=Downloads&amp;labelColor=102A43&amp;color=8875DB&amp;displayAssetName=false" height="36" alt="macOS Alpha 2 r03 ZIP download count"></a>
+  <br>
+  <a href="macos/README.md">macOS Alpha 2 r03 · Universal ZIP · Setup and test status</a>
   <br>
   <sub>Native CI build · Experimental · Not notarized · Mac desktop testing pending</sub>
 </p>
@@ -39,7 +46,17 @@
 | Avoid overwriting a file | Keep a numbered copy or replace the existing file after the download. |
 | Find a finished download | Select **Open file** or **Open folder** in the completion window. |
 
-## What's new in r15 (Windows)
+## Windows r18 preview
+
+**46.25% — Windows11.iso — Pulsar IDM** shows how the progress title changes during a download. An ellipsis means the size is unknown.
+
+- Drag a floating ring to reposition it. Hover for speed and ETA, double-click for details or right-click for controls. The × hides only that ring.
+- With rings enabled, closing the progress window leaves the transfer running. Use Pause to suspend it.
+- Open **Options → General** to change ring visibility, size, opacity and startup behavior.
+
+[Windows r18 release and SHA-256](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/v1.1.0-r18) · Unsigned preview. The installer build and 52 logic checks passed. Windows desktop and upgrade tests remain pending. Back up `%LOCALAPPDATA%\PulsarVideoTest`, pause downloads, exit Pulsar from the tray and close browsers before upgrading.
+
+## Windows r15 stable
 
 - Separate **Minimize** and **↓ Tray** controls, with per-transfer restore.
 - Category-folder remembering enabled by default.
@@ -48,7 +65,7 @@
 
 ## Linux and macOS previews
 
-Alpha 2 r02 is now available for Linux x64 and macOS Universal (Intel + Apple Silicon). Both were built with native toolchains on GitHub Actions; published asset checksums match the CI outputs. They include the four progress-window and folder-preference improvements from Windows r15, adapted for each platform. Linux passed automated offscreen GUI and local engine checks; macOS passed native arm64 range-worker checks and universal architecture validation. Real Linux/macOS desktop installations and browser handoff remain unverified. These are **pre-releases**, not full Windows feature parity. Proprietary source is kept private.
+Alpha 2 r03 is now available for Linux x64 and macOS Universal (Intel + Apple Silicon). Both were built with native toolchains on GitHub Actions; published asset checksums match the CI outputs. Both include live progress titles and movable rings. Linux supports individual rings for concurrent transfers. macOS handles one active transfer at a time. Linux passed automated offscreen GUI and local engine checks; macOS passed native arm64 range-worker checks and universal architecture validation. Real Linux/macOS desktop installations and browser handoff remain unverified. These are **pre-releases**, not full Windows feature parity. Proprietary source is kept private.
 
 ## Installation
 

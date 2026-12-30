@@ -1,10 +1,14 @@
-# Pulsar IDM for Linux · Alpha 2 r02
+# Pulsar IDM for Linux · Alpha 2 r03
 
-[**Download the amd64 installer**](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/linux-v1.1.0-alpha2-r02/pulsar-idm_1.1.0-alpha2-r02_amd64.deb) · 1.1.0-alpha2-r02 · unsigned preview
+[**Download the amd64 installer**](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/linux-v1.1.0-alpha2-r03/pulsar-idm_1.1.0-alpha2-r03_amd64.deb) · 1.1.0-alpha2-r03 · unsigned preview
 
 This native Linux edition puts file downloads, a persistent queue and optional media tools in one desktop window. Each transfer has its own progress dialog. Use **Download Later** to queue a job or schedule a time while Pulsar is running. Choose a numbered copy or replace an existing file after the new download succeeds.
 
-## What's new in Alpha 2 r02
+## What's new in Alpha 2 r03
+
+The title bar shows the percentage and filename when the total size is known. Drag the ring to move it, double-click for details, or click × to hide it without interrupting the download. Use **Floating rings** on the dashboard.
+
+### Retained from Alpha 2 r02
 
 - Separate minimize-to-tray action, with restore from the tray's Download windows submenu (normal minimize fallback if no tray is available).
 - Remember category folder checked by default; uncheck when a one-off save location should not be remembered.
@@ -20,13 +24,13 @@ Targets current Debian-family x64 desktops with glibc 2.39 or later and Qt 5.15 
 Download the package, open a terminal in its folder and check the file before installing.
 
 ```sh
-echo '58c159e5c8e06e847285306792bca178766dd77e0f2dd6f41e099935cc639d10  pulsar-idm_1.1.0-alpha2-r02_amd64.deb' | sha256sum -c -
+echo '489ab7f1e26efcbb82d0e6681ee151e9461ed52c2475d4d0a10538973f18e9f7  pulsar-idm_1.1.0-alpha2-r03_amd64.deb' | sha256sum -c -
 ```
 
 Continue only if the result is **OK**.
 
 ```sh
-sudo apt install ./pulsar-idm_1.1.0-alpha2-r02_amd64.deb
+sudo apt install ./pulsar-idm_1.1.0-alpha2-r03_amd64.deb
 pulsar-idm
 ```
 
@@ -42,7 +46,7 @@ Restart the browser after installation. The package installs native messaging ma
 
 ## Test status and removal
 
-Nine shared HTTP range regression cases passed, with actual peak 16 and 32 concurrent requests and byte-identical output. Automated Linux checks with a local HTTP server covered file contents, pause and range resume, queue restoration, destination conflicts, replacement, MP4, MP3 and native host messages across separate real Linux processes, including replay rejection, confirmed renewal and partial-data rejection. The exact bundled extension worker was tested with mock browser APIs. The r02 packaged executable was tested after extraction with Qt running offscreen on Ubuntu 24.04, including the default folder checkbox, collapsed details and automatic completion window transition. The published package checksum was independently matched against CI. Clean installation, real browser capture, live media sites, tray behavior and window focus still need desktop testing.
+Nine shared HTTP range regression cases passed, with actual peak 16 and 32 concurrent requests and byte-identical output. Automated Linux checks with a local HTTP server covered file contents, pause and range resume, queue restoration, destination conflicts, replacement, MP4, MP3 and native host messages across separate real Linux processes, including replay rejection, confirmed renewal and partial-data rejection. The exact bundled extension worker was tested with mock browser APIs. The r03 packaged executable was tested after extraction with Qt running offscreen on Ubuntu 24.04, including the default folder checkbox, collapsed details and automatic completion window transition. The published package checksum was independently matched against CI. Clean installation, real browser capture, live media sites, tray behavior and window focus still need desktop testing.
 
 The queue stores URLs and destination paths locally under `$XDG_DATA_HOME/RumiPK/Pulsar-IDM` (normally `~/.local/share/RumiPK/Pulsar-IDM`). Avoid sharing queue files or private links. Exit Pulsar, remove the browser extension and run `sudo apt purge pulsar-idm` to uninstall. Personal downloads and user data remain.
 

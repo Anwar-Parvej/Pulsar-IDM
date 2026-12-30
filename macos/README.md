@@ -1,22 +1,26 @@
-Pulsar IDM for macOS • 1.1.0 Alpha 2 r02
+Pulsar IDM for macOS • 1.1.0 Alpha 2 r03
 ====================================
 
-[**Download the universal ZIP**](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/macos-v1.1.0-alpha2-r02/Pulsar-IDM-macOS-1.1.0-alpha2-r02-universal.zip) · [Pre-release notes](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/macos-v1.1.0-alpha2-r02)
+[**Download the universal ZIP**](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/macos-v1.1.0-alpha2-r03/Pulsar-IDM-macOS-1.1.0-alpha2-r03-universal.zip) · [Pre-release notes](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/macos-v1.1.0-alpha2-r03)
 
 Verify the archive in Terminal from your download directory.
 
 ```sh
-shasum -a 256 Pulsar-IDM-macOS-1.1.0-alpha2-r02-universal.zip
+shasum -a 256 Pulsar-IDM-macOS-1.1.0-alpha2-r03-universal.zip
 ```
 
-Expected SHA-256 `94068e54976d9b0b5987f5e08b0f4b73b30f72f9f319e5fbd05c4d60718d1bf9`
+Expected SHA-256 `c493611132da3759108a656ca5edf32390f535019722d3867874f1da91d3cc98`
 
 Experimental Universal 2 application for Apple Silicon and Intel. Targets macOS 12 or later. Built natively with Apple SDK on a macOS 15 arm64 GitHub Actions runner. Verified both Intel and Apple Silicon slices in the app, host and worker, ZIP integrity, executable permissions and bundle metadata. GUI launch, actual installation, Intel runtime, menu bar and browser integration remain unverified.
 
 This ZIP has no Apple Developer ID signature or notarization. Gatekeeper may block the app. Leave macOS security protections enabled. If blocked, report the message and wait for a verified build.
 
-What's new in Alpha 2 r02
+What's new in Alpha 2 r03
 --------------------------
+
+The title bar shows the percentage and filename when the total size is known. Drag the ring to move it, double-click for details, or click × to hide it without interrupting the download. Use **Floating ring** in the menu bar. One active transfer is supported at a time.
+
+### Retained from Alpha 2 r02
 
 - Separate To menu bar progress control and restore from the Pulsar menu; regular Dock minimization remains available.
 - Remember category folder checked by default in the save panel.
