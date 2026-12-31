@@ -1,0 +1,60 @@
+name: Publish verified Windows r22
+on:
+  push:
+    branches: [publish-windows-r22]
+    paths: ['.github/workflows/publish-windows-r22.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: Anwar-Parvej/Pulsar-IDM
+      TAG: v1.1.0-r22
+      FILE: Pulsar-Setup-v1.1.0-r22-x64.exe
+      HASH: f5dfc87f3620fa734b74f017166983497e24feff49551b9cdeb1ac46ef0a020c
+    steps:
+      - name: Assemble and check installer
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REPOSITORY" = "$GH_REPO"
+          test "$(gh api repos/$GH_REPO/commits/main --jq .sha)" = "0d8aabff8c2e74c42472ef187be895c81e8c8c70"
+          gh api repos/$GH_REPO/releases/latest --jq .tag_name
+          for blob in 0d260b0c0bf42ebcecc0495773dd9a31e7910f7e 0cae3e04040bb91305843bd738f4080d2b81c0c8 02bfe4c85aa64513998e1d889f472b6b5f3bf089 b451dc2a814ff912d16a137779c50cc0174440c5 6d95bfdb8eccdb3fcc08a4372cf48fd944c3f958 90f5be7d7ba1f94c70e7f698cf57d0e39638fa9f b02694ee6bb39be3dc28f6fc92072573e9106d30 df46e0f8025753b2068aa84061f728f17b4586fa 9f48a1834eeb7b6028fa07e151a471d9813b2435 1de23ebf16fee2e2b1735cc95c3ca2d694fc80e8 f91feafa1760727650115aef73bcad3fca676ee1 8074a96d7e4ac9317c143ef393d711b1515cc05a cc8544ddce27bc80dd045805d66dd048c6aa8eb2 086ac406f67194b9257c3134b40fcd19d35f5c7c cf24f95788cd4ef54630e100efce4f1210482500 3ad9f6d0b4362b1d0a07d1ec785dfa2339ee3cb9 bc379977feb106f44275fa85c157bb1ad174d210 3994a2c79ac1c39a4166dc093ee282b8af2b9763 009eb7211420235e432caf8d2bc86a925da775ea c07ec23ebeebcd316a6dd2f885e26014ac097ea1 1a0aeedf8fffa1bc5e6565e6db9366647d3a19ac f3939c8a460b84475beaf97c307759e8b18f5f0b 4cde71e8b4a465762d31546833cb1fb41f74e616; do
+            gh api -H 'Accept: application/vnd.github.raw+json' repos/$GH_REPO/git/blobs/$blob >> "$FILE"
+          done
+          echo "$HASH  $FILE" > SHA256SUMS.txt
+          sha256sum -c SHA256SUMS.txt
+          file "$FILE" | grep 'PE32'
+      - name: Verify draft assets and publish
+        shell: bash
+        run: |
+          set -euo pipefail
+          cat > notes.md <<'NOTES'
+          ## Smooth Progress Update · Windows x64
+
+          - The progress bar, title and both circular indicators follow incoming data across parallel HTTP(S) connections, with 125 ms progress sampling. Resume uses the saved file prefix.
+          - Choose independent styles for the progress window and desktop widget in **Options → Appearance**. Defaults are Comet Dots and Orbit.
+          - Choose captured extensions in **Options → File Types**. Browser extension v1.5.7 remains compatible.
+
+          **Upgrade** — Pause transfers, exit Pulsar from the tray and close browsers before installing. The installer is unsigned. Compare its SHA-256 with the checksum below.
+
+          **SHA-256** `f5dfc87f3620fa734b74f017166983497e24feff49551b9cdeb1ac46ef0a020c`
+          NOTES
+          gh release create "$TAG" "$FILE" SHA256SUMS.txt --draft --target "0d8aabff8c2e74c42472ef187be895c81e8c8c70" --title "Pulsar IDM v1.1.0-r22 · Smooth Progress Update (Windows x64)" --notes-file notes.md
+          mkdir verify
+          release_id=$(gh api "repos/$GH_REPO/releases" --jq ".[]|select(.tag_name==\"$TAG\" and .draft==true)|.id")
+          for asset in "$FILE" SHA256SUMS.txt; do
+            asset_id=$(gh api "repos/$GH_REPO/releases/$release_id/assets" --jq ".[]|select(.name==\"$asset\")|.id")
+            gh api -H 'Accept: application/octet-stream' "repos/$GH_REPO/releases/assets/$asset_id" > "verify/$asset"
+          done
+          cmp "$FILE" "verify/$FILE"
+          cmp SHA256SUMS.txt verify/SHA256SUMS.txt
+          gh release edit "$TAG" --draft=false --latest
+          test "$(gh api repos/$GH_REPO/releases/latest --jq .tag_name)" = "$TAG"
+          curl --fail --location --retry 3 --silent --show-error "https://github.com/$GH_REPO/releases/download/$TAG/$FILE" -o public.exe
+          cmp "$FILE" public.exe
+          echo "VERIFIED $TAG $HASH"
