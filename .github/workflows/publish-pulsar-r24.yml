@@ -1,0 +1,182 @@
+name: Publish verified Pulsar desktop packages
+on:
+  push:
+    branches: [publish-pulsar-r24]
+    paths: ['.github/workflows/publish-pulsar-r24.yml']
+permissions:
+  contents: write
+concurrency: pulsar-r24-publication
+jobs:
+  windows:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: Anwar-Parvej/Pulsar-IDM
+      TAG: v1.1.0-r24
+      FILE: Pulsar-Setup-v1.1.0-r24-x64.exe
+      HASH: 71c6e9db3981c4a8eff1a2636d30037f4847e0b09dcddbea3cd7db4712fb64dd
+    steps:
+      - name: Verify package, publish and compare public downloads
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REPOSITORY" = "$GH_REPO"
+          for blob in ca03719879f198060c51360071cce3c2726812d9 9f5cc3f1485fcebae70a1bcbfbf5924ed31fee4d 0036829a3b312f78dea3805304f0874bc9a5558f b409ed0959e0f4fc6fb4c3a67b5e4a1e87907838 16c0caea9eddff28b8b43575c9fce0d1b497794c c53724da80f335df4fdb2c16dbbfac9413236caa 86e7cc86bc9e17a5a4137fa383536d1f625747fd f1d6a022eebe58124b4845182c2a32cf6fd23c21 3ecf09681b69f77f430f52a4a19daaa299145b81 97d02d6ec5cf0aa6135e944a50ee5a8ec0eea243 c44d2977f6269e672df587f4a586da957fda2cba b71501c1642b5c3e3bdd8a6dbe1f190e6d8debf2 238bf75ee07a25916a61e9fb95852e61d47a495c 0fb1e6159a0925e8f9dec3034a39b7ae605b671b f7874ebb6393412cc03a232acbeaad4f173981a5 eb2c66ba2a2dd7cec5036fa01d856797eea41d7a 49ce9993ec7e7dace9daf341bc3743a4c48c0cc2 adcfa2f0bb801a993d66db4b42fe6d2e4d52d2a1 7efb1a6ebad70737d434ca6d7885379b20227963 549e3d4c16de1cdfea0b0e78f7f8700513c149aa b9267aa98317f1176b8779f930e781e4ab74d79a 9d109ed943e63329631e9c7e5f5669d1111b2949 d6e2fadc81f41c9934ad7689eae77ce925cfddb1; do
+            gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GH_REPO/git/blobs/$blob" >> "$FILE"
+          done
+          echo "$HASH  $FILE" > SHA256SUMS.txt
+          sha256sum -c SHA256SUMS.txt
+          file "$FILE" | grep PE32
+          cat > notes.md <<'NOTES'
+          Right-click a direct HTTP or HTTPS file link and choose **Download Later with PIDM**. It goes to **Main → Pending** without opening the download dialog. Start it when ready. Duplicate links are checked before adding them. Use the browser for temporary or session-bound downloads.
+          
+          Pause downloads, back up your profile, exit Pulsar from the tray and close browsers before installing. This Windows installer is unsigned.
+          
+          **Browser update** — Reload the installed ChromeExtension folder (v1.5.9) in Chrome, Edge or Brave. Firefox v1.5.9 is unsigned for temporary testing. The bundled signed v1.5.7 supports the previous workflow without the new queue menu.
+          
+          Automated Windows checks passed. Manual desktop and live browser testing is pending.
+          
+          **SHA-256** `71c6e9db3981c4a8eff1a2636d30037f4847e0b09dcddbea3cd7db4712fb64dd`
+          NOTES
+          lookup() {
+            gh api "repos/$GH_REPO/releases?per_page=100" --jq ".[]|select(.tag_name==\"$TAG\")|.id"
+          }
+          rid=$(lookup)
+          if [ -z "$rid" ]; then
+            gh release create "$TAG" "$FILE" SHA256SUMS.txt --draft  --target "37f6cf9d15eaba3ba889d657f73121d7c89123ab" --title "Pulsar IDM v1.1.0-r24 · Smart Queue Integration (Windows x64)" --notes-file notes.md
+            rid=$(lookup)
+          fi
+          test -n "$rid"
+          for asset in "$FILE" SHA256SUMS.txt; do
+            id=$(gh api "repos/$GH_REPO/releases/$rid/assets" --jq ".[]|select(.name==\"$asset\")|.id")
+            test -n "$id"
+            gh api -H 'Accept: application/octet-stream' "repos/$GH_REPO/releases/assets/$id" > "verify-$asset"
+            cmp "$asset" "verify-$asset"
+          done
+          if [ "$(gh api "repos/$GH_REPO/releases/$rid" --jq .draft)" = true ]; then
+            gh api -X PATCH "repos/$GH_REPO/releases/$rid" -F draft=false -F prerelease=false -f make_latest=true --jq .html_url
+          fi
+          test "$(gh api "repos/$GH_REPO/releases/tags/$TAG" --jq .prerelease)" = "false"
+          for asset in "$FILE" SHA256SUMS.txt; do
+            curl -fsSL --retry 4 --retry-all-errors "https://github.com/$GH_REPO/releases/download/$TAG/$asset" -o "public-$asset"
+            cmp "$asset" "public-$asset"
+          done
+          echo "VERIFIED $TAG $HASH"
+  linux:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: Anwar-Parvej/Pulsar-IDM
+      TAG: linux-v1.1.0-alpha2-r05
+      FILE: pulsar-idm_1.1.0-alpha2-r05_amd64.deb
+      HASH: da82be3194b611a7e7a7b347a908831cdabf04afcb03eef071cb86be724c7af9
+    steps:
+      - name: Verify package, publish and compare public downloads
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REPOSITORY" = "$GH_REPO"
+          for blob in 5fe198244b405415f17a006da1ba90143f9f06a6; do
+            gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GH_REPO/git/blobs/$blob" >> "$FILE"
+          done
+          echo "$HASH  $FILE" > SHA256SUMS.txt
+          sha256sum -c SHA256SUMS.txt
+          test "$(dpkg-deb -f "$FILE" Version)" = "1.1.0~alpha2+rev5"
+          cat > notes.md <<'NOTES'
+          **Experimental amd64 .deb** for Debian-family desktops with glibc 2.39+ and Qt 5.15, built on Ubuntu 24.04. Quit Pulsar and back up your profile first.
+          
+          Verify SHA256SUMS.txt in the download folder with `sha256sum -c SHA256SUMS.txt`. If it passes, run `sudo apt install ./pulsar-idm_1.1.0-alpha2-r05_amd64.deb` and launch `pulsar-idm`. Try Add URL with a small public file.
+          
+          This preview adds mirror verification, bandwidth controls and transfer monitoring. Automated checks covered parallel downloads, pause, queue restoration and browser handoff. Desktop installation and live browser tests are pending. [Linux guide](https://github.com/Anwar-Parvej/Pulsar-IDM/blob/main/linux/README.md)
+          
+          **SHA-256** `da82be3194b611a7e7a7b347a908831cdabf04afcb03eef071cb86be724c7af9`
+          NOTES
+          lookup() {
+            gh api "repos/$GH_REPO/releases?per_page=100" --jq ".[]|select(.tag_name==\"$TAG\")|.id"
+          }
+          rid=$(lookup)
+          if [ -z "$rid" ]; then
+            gh release create "$TAG" "$FILE" SHA256SUMS.txt --draft --prerelease --target "37f6cf9d15eaba3ba889d657f73121d7c89123ab" --title "Pulsar IDM for Linux · 1.1.0 Alpha 2 r05 (amd64)" --notes-file notes.md
+            rid=$(lookup)
+          fi
+          test -n "$rid"
+          for asset in "$FILE" SHA256SUMS.txt; do
+            id=$(gh api "repos/$GH_REPO/releases/$rid/assets" --jq ".[]|select(.name==\"$asset\")|.id")
+            test -n "$id"
+            gh api -H 'Accept: application/octet-stream' "repos/$GH_REPO/releases/assets/$id" > "verify-$asset"
+            cmp "$asset" "verify-$asset"
+          done
+          if [ "$(gh api "repos/$GH_REPO/releases/$rid" --jq .draft)" = true ]; then
+            gh api -X PATCH "repos/$GH_REPO/releases/$rid" -F draft=false -F prerelease=true -f make_latest=false --jq .html_url
+          fi
+          test "$(gh api "repos/$GH_REPO/releases/tags/$TAG" --jq .prerelease)" = "true"
+          for asset in "$FILE" SHA256SUMS.txt; do
+            curl -fsSL --retry 4 --retry-all-errors "https://github.com/$GH_REPO/releases/download/$TAG/$asset" -o "public-$asset"
+            cmp "$asset" "public-$asset"
+          done
+          echo "VERIFIED $TAG $HASH"
+  macos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: Anwar-Parvej/Pulsar-IDM
+      TAG: macos-v1.1.0-alpha2-r05
+      FILE: Pulsar-IDM-macOS-1.1.0-alpha2-r05-universal.zip
+      HASH: 20c588f2049cc7154a9eb31b78bbf76b475d7fe5ff5fc742bb17e8000609083b
+    steps:
+      - name: Verify package, publish and compare public downloads
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REPOSITORY" = "$GH_REPO"
+          for blob in f3eda6091fde7dd04f4f231c48ecf566e00c0cc6 e8c2fed54cd8c85fc56fbc2e2afa9c90db5534dd ba25386705940a41e0c5685086b341491bb5dfc1 04fa2f72c659f714846699af0149e232133cb8d6 c970bd789eedd93d09f877e077bf135e12a6819e f6737b5b1a48fc1422710ca7e0ba68e4c873ca38 899c252464b251db86a7f9ea3ec2fdeae85b1499 14f98a7c156ad0774832f39797d580a9c98cb336 a21ed17378c511228c95bb235714c67c5b9e6d9e; do
+            gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GH_REPO/git/blobs/$blob" >> "$FILE"
+          done
+          echo "$HASH  $FILE" > SHA256SUMS.txt
+          sha256sum -c SHA256SUMS.txt
+          unzip -tq "$FILE"
+          cat > notes.md <<'NOTES'
+          **Experimental Universal 2 ZIP** for macOS 12+ on Apple Silicon and Intel. Adds mirror verification, bandwidth controls and transfer monitoring.
+          
+          Quit Pulsar and back up your profile. Verify the ZIP with `shasum -a 256 -c SHA256SUMS.txt`, extract in Finder and move Pulsar IDM.app to Applications. This preview lacks Apple Developer ID signing and notarization. If Gatekeeper blocks it, keep protections enabled and wait for a signed version.
+          
+          Automated transfer, extension and bundle checks passed. Desktop launch, Intel runtime and live browser tests are pending. [macOS guide](https://github.com/Anwar-Parvej/Pulsar-IDM/blob/main/macos/README.md)
+          
+          **SHA-256** `20c588f2049cc7154a9eb31b78bbf76b475d7fe5ff5fc742bb17e8000609083b`
+          NOTES
+          lookup() {
+            gh api "repos/$GH_REPO/releases?per_page=100" --jq ".[]|select(.tag_name==\"$TAG\")|.id"
+          }
+          rid=$(lookup)
+          if [ -z "$rid" ]; then
+            gh release create "$TAG" "$FILE" SHA256SUMS.txt --draft --prerelease --target "37f6cf9d15eaba3ba889d657f73121d7c89123ab" --title "Pulsar IDM for macOS · 1.1.0 Alpha 2 r05 (Universal)" --notes-file notes.md
+            rid=$(lookup)
+          fi
+          test -n "$rid"
+          for asset in "$FILE" SHA256SUMS.txt; do
+            id=$(gh api "repos/$GH_REPO/releases/$rid/assets" --jq ".[]|select(.name==\"$asset\")|.id")
+            test -n "$id"
+            gh api -H 'Accept: application/octet-stream' "repos/$GH_REPO/releases/assets/$id" > "verify-$asset"
+            cmp "$asset" "verify-$asset"
+          done
+          if [ "$(gh api "repos/$GH_REPO/releases/$rid" --jq .draft)" = true ]; then
+            gh api -X PATCH "repos/$GH_REPO/releases/$rid" -F draft=false -F prerelease=true -f make_latest=false --jq .html_url
+          fi
+          test "$(gh api "repos/$GH_REPO/releases/tags/$TAG" --jq .prerelease)" = "true"
+          for asset in "$FILE" SHA256SUMS.txt; do
+            curl -fsSL --retry 4 --retry-all-errors "https://github.com/$GH_REPO/releases/download/$TAG/$asset" -o "public-$asset"
+            cmp "$asset" "public-$asset"
+          done
+          echo "VERIFIED $TAG $HASH"
+  latest:
+    needs: [windows, linux, macos]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: test "$(gh api repos/Anwar-Parvej/Pulsar-IDM/releases/latest --jq .tag_name)" = "v1.1.0-r24"
