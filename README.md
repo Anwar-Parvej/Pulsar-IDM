@@ -3,25 +3,25 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/v1.1.0-r22/Pulsar-Setup-v1.1.0-r22-x64.exe"><img src="https://img.shields.io/badge/%E2%86%93_Download_for_Windows_x64-087F8C?style=for-the-badge" height="36" alt="Download Pulsar IDM v1.1.0-r22 for Windows x64"></a>
+  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/v1.1.0-r24/Pulsar-Setup-v1.1.0-r24-x64.exe"><img src="https://img.shields.io/badge/%E2%86%93_Download_for_Windows_x64-087F8C?style=for-the-badge" height="36" alt="Download Pulsar IDM v1.1.0-r24 for Windows x64"></a>
   &nbsp;
-  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/v1.1.0-r22"><img src="https://img.shields.io/github/downloads/Anwar-Parvej/Pulsar-IDM/v1.1.0-r22/Pulsar-Setup-v1.1.0-r22-x64.exe?style=for-the-badge&amp;label=Downloads&amp;labelColor=102A43&amp;color=15B8CA&amp;displayAssetName=false" height="36" alt="Windows installer download count for v1.1.0-r22"></a>
+  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/v1.1.0-r24"><img src="https://img.shields.io/github/downloads/Anwar-Parvej/Pulsar-IDM/v1.1.0-r24/Pulsar-Setup-v1.1.0-r24-x64.exe?style=for-the-badge&amp;label=Downloads&amp;labelColor=102A43&amp;color=15B8CA&amp;displayAssetName=false" height="36" alt="Windows installer download count for v1.1.0-r24"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/linux-v1.1.0-alpha2-r04/pulsar-idm_1.1.0-alpha2-r04_amd64.deb"><img src="https://img.shields.io/badge/%E2%86%93_Download_for_Linux_amd64-AC490E?style=for-the-badge&amp;logo=linux&amp;logoColor=white" height="36" alt="Download Pulsar IDM for Linux amd64 (.deb), Alpha 2 r04"></a>
+  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/linux-v1.1.0-alpha2-r05/pulsar-idm_1.1.0-alpha2-r05_amd64.deb"><img src="https://img.shields.io/badge/%E2%86%93_Download_for_Linux_amd64-AC490E?style=for-the-badge&amp;logo=linux&amp;logoColor=white" height="36" alt="Download Pulsar IDM for Linux amd64 (.deb), Alpha 2 r05"></a>
   &nbsp;
-  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/linux-v1.1.0-alpha2-r04"><img src="https://img.shields.io/github/downloads/Anwar-Parvej/Pulsar-IDM/linux-v1.1.0-alpha2-r04/pulsar-idm_1.1.0-alpha2-r04_amd64.deb?style=for-the-badge&amp;label=Downloads&amp;labelColor=102A43&amp;color=F59E0B&amp;displayAssetName=false" height="36" alt="Linux installer download count for Alpha 2 r04"></a>
+  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/linux-v1.1.0-alpha2-r05"><img src="https://img.shields.io/github/downloads/Anwar-Parvej/Pulsar-IDM/linux-v1.1.0-alpha2-r05/pulsar-idm_1.1.0-alpha2-r05_amd64.deb?style=for-the-badge&amp;label=Downloads&amp;labelColor=102A43&amp;color=F59E0B&amp;displayAssetName=false" height="36" alt="Linux installer download count for Alpha 2 r05"></a>
   <br>
-  <a href="linux/README.md">Linux Alpha 2 r04 · .deb · Installation and test status</a>
+  <a href="linux/README.md">Linux Alpha 2 r05 · .deb · Installation and test status</a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/macos-v1.1.0-alpha2-r04/Pulsar-IDM-macOS-1.1.0-alpha2-r04-universal.zip"><img src="https://img.shields.io/badge/%E2%86%93_Download_for_macOS-494190?style=for-the-badge&amp;logo=apple&amp;logoColor=white" height="36" alt="Download Pulsar IDM for macOS Alpha 2 r04, Apple Silicon and Intel"></a>
+  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/macos-v1.1.0-alpha2-r05/Pulsar-IDM-macOS-1.1.0-alpha2-r05-universal.zip"><img src="https://img.shields.io/badge/%E2%86%93_Download_for_macOS-494190?style=for-the-badge&amp;logo=apple&amp;logoColor=white" height="36" alt="Download Pulsar IDM for macOS Alpha 2 r05, Apple Silicon and Intel"></a>
   &nbsp;
-  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/macos-v1.1.0-alpha2-r04"><img src="https://img.shields.io/github/downloads/Anwar-Parvej/Pulsar-IDM/macos-v1.1.0-alpha2-r04/Pulsar-IDM-macOS-1.1.0-alpha2-r04-universal.zip?style=for-the-badge&amp;label=Downloads&amp;labelColor=102A43&amp;color=8875DB&amp;displayAssetName=false" height="36" alt="macOS Alpha 2 r04 ZIP download count"></a>
+  <a href="https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/macos-v1.1.0-alpha2-r05"><img src="https://img.shields.io/github/downloads/Anwar-Parvej/Pulsar-IDM/macos-v1.1.0-alpha2-r05/Pulsar-IDM-macOS-1.1.0-alpha2-r05-universal.zip?style=for-the-badge&amp;label=Downloads&amp;labelColor=102A43&amp;color=8875DB&amp;displayAssetName=false" height="36" alt="macOS Alpha 2 r05 ZIP download count"></a>
   <br>
-  <a href="macos/README.md">macOS Alpha 2 r04 · Universal ZIP · Setup and test status</a>
+  <a href="macos/README.md">macOS Alpha 2 r05 · Universal ZIP · Setup and test status</a>
   <br>
   <sub>Native CI build · Experimental · Not notarized · Mac desktop testing pending</sub>
 </p>
@@ -39,7 +39,10 @@
 | Avoid overwriting a file | Keep a numbered copy or replace the existing file after the download. |
 | Find a finished download | Select **Open file** or **Open folder** in the completion window. |
 
-## Windows r22 · Smooth Progress Update
+## Windows r24 · Smart Queue Integration
+
+- Right-click a direct HTTP or HTTPS file link and choose **Download Later with PIDM** to add it to **Main → Pending**. The app checks for duplicates and skips the download dialog. Start the queue when ready.
+- For temporary or session-bound links, use the browser download. Automated queue checks passed. Manual desktop and live browser tests are pending.
 
 - The progress bar, title and floating indicators follow incoming HTTP(S) data across parallel connections. Pulsar samples progress every 125 ms. Resuming uses the part saved to disk, so the percentage can drop after a pause or retry.
 - Choose separate designs for the download window and desktop widget in **Options → Appearance → Circular Progress Style**. Choose Classic, Comet Dots, Pulse Dial, Orbit or Soft Segments.
@@ -50,14 +53,14 @@ Before upgrading, back up `%LOCALAPPDATA%\PulsarVideoTest`, pause active downloa
 
 ## Linux and macOS previews
 
-Alpha 2 r04 brings concurrent downloads, individual floating rings, live progress titles and Studio controls to Linux amd64 and macOS Universal. Use Studio to schedule queues, adjust speed limits and verify files. Both **pre-releases** passed automated transfer and offscreen UI tests. Desktop installation and live browser capture still need testing. See the platform guides above for requirements and SHA-256 checksums.
+Alpha 2 r05 adds bandwidth controls, verified mirrors and transfer monitoring on Linux amd64 and macOS Universal. Use Studio to schedule queues, adjust speed limits and verify files. Both packages include browser extension v1.5.7. Direct queueing from the v1.5.9 menu is currently a Windows feature. Both **pre-releases** passed automated transfer tests. Desktop installation and live browser capture still need testing. See the platform guides above for requirements and SHA-256 checksums.
 
 ## Installation
 
-**Windows x64 · Installer v1.1.0-r22 · Browser extension v1.5.7**
+**Windows x64 · Installer v1.1.0-r24 · Browser extension v1.5.9**
 
-1. [Download the Windows x64 installer](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/v1.1.0-r22/Pulsar-Setup-v1.1.0-r22-x64.exe) (`Pulsar-Setup-v1.1.0-r22-x64.exe`, 63.44 MiB).
-2. Check the installer against the SHA-256 hash on the [v1.1.0-r22 release page](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/v1.1.0-r22). The installer is unsigned.
+1. [Download the Windows x64 installer](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/v1.1.0-r24/Pulsar-Setup-v1.1.0-r24-x64.exe) (`Pulsar-Setup-v1.1.0-r24-x64.exe`, 63.50 MiB).
+2. Check the installer against the SHA-256 hash on the [v1.1.0-r24 release page](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/v1.1.0-r24). The installer is unsigned.
 3. Open Setup normally (no Run as administrator), review the license and launch **Pulsar Download Manager**. If the old copy is in Program Files, Settings → Apps must remove it first; that removal may ask for administrator permission once.
 4. Connect your browser below. To download video or MP3 files, also install the [video tools](#video-and-mp3).
 
@@ -67,16 +70,16 @@ Alpha 2 r04 brings concurrent downloads, individual floating rings, live progres
 Open PowerShell in the folder containing the downloaded installer and run
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\Pulsar-Setup-v1.1.0-r22-x64.exe'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\Pulsar-Setup-v1.1.0-r24-x64.exe'
 ```
 
-Compare the full hash with the SHA-256 hash on the [v1.1.0-r22 release page](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/v1.1.0-r22). If the values differ, stop and download the installer again from Releases.
+Compare the full hash with the SHA-256 hash on the [v1.1.0-r24 release page](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/tag/v1.1.0-r24). If the values differ, stop and download the installer again from Releases.
 
 </details>
 
 ## Browser setup
 
-The developer verified smooth progress during a Firefox installer download on Windows. Browser integration still uses extension v1.5.7.
+Use extension **v1.5.9** for direct queueing on Windows r24. If Chrome, Edge or Brave already loads the installed folder, reload the extension and check its version. If it points to an older folder, load the updated folder below.
 
 | Browser | Open this address | Extension |
 | --- | --- | --- |
@@ -91,7 +94,7 @@ The developer verified smooth progress during a Firefox installer download on Wi
 %LOCALAPPDATA%\Programs\Pulsar Download Manager\ChromeExtension
 ```
 
-**Firefox** — Download the [signed Firefox extension v1.5.7](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/v1.1.0-r11/Pulsar-IDM-1.5.7.xpi) from its original r11 release (Firefox 142+); the identical signed XPI is bundled with r22. In **Add-ons Manager**, open the gear menu, choose **Install Add-on From File…** and select the XPI. Review the requested permissions and confirm.
+**Firefox** — Download the [signed Firefox extension v1.5.7](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/v1.1.0-r11/Pulsar-IDM-1.5.7.xpi) from its original r11 release (Firefox 142+). This signed version is bundled with r24 and lacks the new queue menu. Firefox v1.5.9 is unsigned and intended for temporary testing only. In **Add-ons Manager**, open the gear menu, choose **Install Add-on From File…** and select the XPI. Review the requested permissions and confirm.
 
 **Try it** — With Pulsar running, click a direct download link. The **Download File Info** window lets you choose a file name and location before the transfer starts.
 
