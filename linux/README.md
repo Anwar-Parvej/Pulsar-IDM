@@ -1,14 +1,16 @@
-# Pulsar IDM for Linux · Alpha 2 r04
+# Pulsar IDM for Linux · Alpha 2 r05
 
-[**Download the amd64 installer**](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/linux-v1.1.0-alpha2-r04/pulsar-idm_1.1.0-alpha2-r04_amd64.deb) · 1.1.0-alpha2-r04 · unsigned preview
+[**Download the amd64 installer**](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/linux-v1.1.0-alpha2-r05/pulsar-idm_1.1.0-alpha2-r05_amd64.deb) · 1.1.0-alpha2-r05 · unsigned preview
 
-## What's new in Alpha 2 r04
+## What's new in Alpha 2 r05
+
+Use **Studio → Queues** to add trusted HTTPS mirrors and the publisher's expected hash. Select a transfer to monitor progress or verify a file. Repair checks a replacement before overwriting the original.
 
 Open **Studio** to set speed limits, schedule named queues, manage playlists, verify files and back up settings. Multiple transfers can run together. Each has a movable progress ring. Click × on a ring to hide it while the download continues. The title shows the filename and percentage when the total size is known.
 
 Quit the previous version and back up your profile before upgrading. Enable login startup in Studio if desired. Keep Pulsar running for scheduled jobs. Stop & Keep preserves partial data. Resume depends on the server and transfer type. Quotas are estimates, speed changes apply at the next start, FTP is anonymous and some Bengali labels remain in English.
 
-Automated offscreen checks covered parallel downloads, floating rings, pause, queue restoration and file integrity. Local HTTP tests reached 16 and 32 concurrent connections. Real desktop installation, browser capture, tray behavior and live media sites still need hands-on testing.
+Automated checks covered parallel downloads, per-file rings, pause, history reload, link renewal and browser handoff. The local range test reached 32 concurrent connections. Desktop installation and live browser tests are pending.
 
 ## Install
 
@@ -17,13 +19,13 @@ Targets current Debian-family x64 desktops with glibc 2.39 or later and Qt 5.15 
 Download the package, open a terminal in its folder and check the file before installing.
 
 ```sh
-echo '96103188b303ec7f547829652a5f853b84d6920fc1f834339b0a49a51bc8eb4b  pulsar-idm_1.1.0-alpha2-r04_amd64.deb' | sha256sum -c -
+echo 'da82be3194b611a7e7a7b347a908831cdabf04afcb03eef071cb86be724c7af9  pulsar-idm_1.1.0-alpha2-r05_amd64.deb' | sha256sum -c -
 ```
 
 Continue only if the result is **OK**.
 
 ```sh
-sudo apt install ./pulsar-idm_1.1.0-alpha2-r04_amd64.deb
+sudo apt install ./pulsar-idm_1.1.0-alpha2-r05_amd64.deb
 pulsar-idm
 ```
 
@@ -31,7 +33,7 @@ You can also launch **Pulsar IDM** from the applications menu. Try **Add URL** w
 
 ## Browser setup
 
-Restart the browser after installation. The package installs native messaging manifests and includes the Chromium extension runtime.
+Use the bundled v1.5.7 extension. The Windows r24 direct queue menu is unavailable in this preview. Restart the browser after installation. The package installs native messaging manifests and includes the Chromium extension runtime.
 
 - **Chrome, Chromium, Edge or Brave** — Open Extensions, enable Developer mode, choose **Load unpacked** and select `/usr/share/pulsar-idm/ChromeExtension`.
 - **Firefox 142+** — Use `/usr/share/pulsar-idm/Pulsar-IDM-1.5.7.xpi` or the [same original signed 1.5.7 extension](https://github.com/Anwar-Parvej/Pulsar-IDM/releases/download/v1.1.0-r11/Pulsar-IDM-1.5.7.xpi). If downloaded to disk, open Add-ons Manager and choose **Install Add-on From File**.
